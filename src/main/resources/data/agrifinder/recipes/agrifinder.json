@@ -1,0 +1,31 @@
+{
+    "category": "misc",
+    "key": {
+        "C": {
+            "item": "minecraft:compass"
+        },
+        "G": {
+            "item": "minecraft:glass_pane"
+        },
+        "I": {
+            "item": "minecraft:iron_ingot"
+        },
+        "L": {
+            "item": "minecraft:oak_leaves"
+        },
+        "S": {
+            "item": "minecraft:oak_sapling"
+        }
+    },
+    "pattern": [
+        " G ",
+        "ISI",
+        "LCL"
+    ],
+    "result": {
+        "count": 1,
+        "item": "agrifinder:agrifinder"
+    },
+    "show_notification": true,
+    "type": "minecraft:crafting_shaped"
+}

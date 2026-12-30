@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="agrifinder"
+version="${file.jarVersion}"
+displayName="AgriFinder"
+logoFile="assets/agrifinder/textures/gui/logo.png"
+authors="Ben"
+description='''AgriFinder locates vegetation, sources, and structures.'''
+[[dependencies.agrifinder]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.agrifinder]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
